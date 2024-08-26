@@ -1,8 +1,8 @@
-====== Layouts ======
+##  Layouts 
 
 Un Layout es un contenedor que contiene una o mas vistas (View) dentro de una Actividad (Activity). Se los define haciendo clic derecho en la carpeta layout ''File > new > Layout Resource File'', Posteriormente, se puede editar tanto en el editor XML como de manera visual.
 
-===== Tipos de Layouts =====
+##  Layouts  Tipos de Layouts
 
 El comportamiento y la posición de las vistas que contiene un Layout puede ser de diferentes tipos:
   * LinearLayout, Coloca las vistas en una fila o columna de manera lineal, ya sea horizontal o verticalmente.
@@ -14,7 +14,7 @@ El comportamiento y la posición de las vistas que contiene un Layout puede ser 
   * <del>AbsoluteLayout</del>
 
 
-==== LinearLayout ====
+## LinearLayout ====
 <figure>
 {{:materias:tecnologias-emergentes:unidad_1:pasted:20240305-005725.png?600}}
 </figure>
